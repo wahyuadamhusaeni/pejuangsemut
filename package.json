@@ -1,0 +1,30 @@
+{
+  "name": "pejuang-semut",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pejuang Semut — game tembak-menembak semut turn-based ala Perjuangan Semut (PixiJS v8 + WebSocket)",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:client": "vite",
+    "dev:server": "node --watch server/index.ts",
+    "build": "vite build",
+    "start": "node server/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/baloo-2": "^5.3.1",
+    "@fontsource/nunito": "^5.3.1",
+    "pixi.js": "^8.24.0",
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/ws": "^8.18.2",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  }
+}
